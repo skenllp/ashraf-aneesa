@@ -119,7 +119,7 @@
   .hero-content{position:relative; z-index:2; max-width:640px;}
   .hero .eyebrow{display:block; margin-bottom:18px;}
   .hero h1{font-size:clamp(38px, 9vw, 64px); line-height:1.15; color:var(--cream);}
-  .hero h1 .amp{display:block; color:var(--gold); font-style:italic; font-size:.6em; margin:6px 0;}
+  .hero h1 .amp{display:block; color:#ffffff; font-style:italic; font-size:.6em; margin:6px 0;}
   .hero-tagline{margin-top:18px; color:var(--muted); font-size:18px; font-style:italic;}
   .countdown{
     display:flex; justify-content:center; gap:clamp(10px,3vw,22px);
