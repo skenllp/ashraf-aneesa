@@ -36,6 +36,7 @@ revealItems.forEach(el => io.observe(el));
 // ---- Gate open + Music autoplay ----
 const openBtn  = document.getElementById('openGate');
 const bgMusic  = document.getElementById('bgMusic');
+const musicBtn = document.getElementById('musicBtn');
 
 openBtn.addEventListener('click', () => {
   // Play music — triggered by user gesture so browsers allow it
@@ -47,6 +48,17 @@ openBtn.addEventListener('click', () => {
   setTimeout(() => {
     document.getElementById('hero').scrollIntoView({ behavior: 'smooth' });
   }, 700);
+});
+
+// Music toggle button
+musicBtn.addEventListener('click', () => {
+  if (bgMusic.paused) {
+    bgMusic.play().catch(() => {});
+    musicBtn.classList.remove('paused');
+  } else {
+    bgMusic.pause();
+    musicBtn.classList.add('paused');
+  }
 });
 
 updateProgress();
@@ -67,9 +79,9 @@ updateProgress();
   // Particle shapes: 'star' | 'petal' | 'dot'
   const SHAPES  = ['star', 'star', 'petal', 'dot'];
   const COLORS  = [
-    'rgba(201,162,75,',   // gold
-    'rgba(234,200,115,',  // gold-bright
-    'rgba(244,238,219,',  // cream
+    'rgba(200,57,58,',    // red (gold equiv)
+    'rgba(230,33,23,',    // bright red
+    'rgba(245,235,230,',  // cream
   ];
   const COUNT   = 55;
 
