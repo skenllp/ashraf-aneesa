@@ -16,9 +16,10 @@
     min-width:320px;
     color:var(--cream);
     background:
-      radial-gradient(circle at 20% 15%, rgba(230,33,23,0.10), transparent 30%),
-      radial-gradient(circle at 80% 60%, rgba(168,67,80,0.12), transparent 34%),
-      linear-gradient(180deg, #080002 0%, #030001 100%);
+      radial-gradient(circle at 20% 15%, rgba(230,33,23,0.22), transparent 35%),
+      radial-gradient(circle at 80% 60%, rgba(180,40,55,0.20), transparent 40%),
+      radial-gradient(circle at 50% 50%, rgba(140,20,30,0.15), transparent 60%),
+      linear-gradient(180deg, #1a0408 0%, #110205 50%, #0a0103 100%);
     font-family:'Cormorant Garamond', serif;
     font-size:19px;
     line-height:1.65;

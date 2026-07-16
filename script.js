@@ -1,5 +1,5 @@
 // ---- Countdown target ----
-const weddingDate = new Date("2026-09-12T11:00:00+05:30").getTime();
+const weddingDate = new Date("2026-08-17T11:00:00+05:30").getTime();
 
 const cd = {
   days:  document.getElementById('cd-days'),
