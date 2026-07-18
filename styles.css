@@ -124,7 +124,7 @@
   .hero-tagline{margin-top:18px; color:var(--muted); font-size:18px; font-style:italic;}
   .countdown{
     display:flex; justify-content:center; gap:clamp(10px,3vw,22px);
-    margin-top:44px; flex-wrap:wrap;
+    margin-top:44px; margin-bottom:28px; flex-wrap:wrap;
   }
   .countdown .unit{
     min-width:74px; padding:14px 6px;
@@ -229,6 +229,10 @@
     max-width:640px; margin:0 auto; text-align:center;
     padding:52px 34px; border:1px solid var(--line); border-radius:6px; background:var(--panel);
     position:relative;
+  }
+  .event-type{
+    font-size:13px; color:var(--gold-bright); font-variant:small-caps; letter-spacing:.18em;
+    margin-bottom:14px; display:block;
   }
   .event-icon{width:44px; height:44px; margin:0 auto 18px; color:var(--gold);}
   .event-title{font-size:clamp(24px,4vw,30px); color:var(--cream);}
